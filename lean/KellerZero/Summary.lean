@@ -18,7 +18,9 @@ Polynomial Maps* (2026), with the gadget of L. Alpöge.
 The same at degree three, the least degree at which it can hold, is
 `threeSAT_reduces_to_cubic_keller_zero` in `CubicReduction.lean`: `10 n + 13 m` variables. A
 smaller map with the same properties, `10 n + ⌈m / 2⌉ + 12` variables, is
-`threeSAT_reduces_with_one_checker` in `CompactReduction.lean`.
+`threeSAT_reduces_with_one_checker` in `CompactReduction.lean`. At degree seven the same
+construction has `3 n + ⌈m / 6⌉ + 5` variables: `Seven.threeSAT_reduces_at_degree_seven` in
+`CompactSeven.lean`.
 `keller_zero_hard_exactly_from_degree_three` below puts the two halves side by side.
 -/
 

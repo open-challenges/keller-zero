@@ -10,6 +10,7 @@ import KellerZero.Cubic11
 import KellerZero.CubicReduction
 import KellerZero.Program
 import KellerZero.CompactReduction
+import KellerZero.CompactSeven
 import KellerZero.Recognition
 import KellerZero.Refutation
 import KellerZero.Open
