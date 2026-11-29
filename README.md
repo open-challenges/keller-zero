@@ -67,6 +67,7 @@ CI rebuilds everything on every push.
 | Theorem ([`lean/KellerZero`](lean/KellerZero)) | Says |
 |---|---|
 | `threeSAT_reduces_with_one_checker` | The reduction at degree 3 with `n + 1` gadgets: `10n + ⌈m/2⌉ + 12` variables, constant nonzero Jacobian determinant, a zero exactly when the formula is satisfiable |
+| `Seven.threeSAT_reduces_at_degree_seven` | The same at Stambler's degree 7 with his three-variable gadget: `3n + ⌈m/6⌉ + 5` variables against his `3n + 3m` |
 | `det_programMap`, `programMap_eq_zero_iff` | Gadgets, any triangular computation on top of them, and one checking gadget: the determinant and the zeros |
 | `threeSAT_reduces_to_cubic_keller_zero` | Stambler's map lowered to degree 3: `10n + 13m` variables, determinant `(-3456)^(n+m)` |
 | `keller_zero_hard_exactly_from_degree_three` | Degree 2 is injective and degree 3 carries 3SAT, in one statement |
