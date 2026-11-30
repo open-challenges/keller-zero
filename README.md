@@ -30,9 +30,12 @@ Nobody has proved P = NP this way, and nothing here is a lower bound on computat
    whatever the number of clauses, because the counting between them is a computation and a
    computation costs no gadget. A map of degree 2 with constant Jacobian determinant is
    injective, so 3 is where hardness starts.
-2. **The complex zero problem is in NP**, assuming the generalized Riemann hypothesis: a zero
-   modulo a prime lifts to a complex zero by Hensel's lemma. So the problem is NP-complete.
-   Counting zeros is #P-hard. (Proofs on paper, from published theorems.)
+2. **A lemma with no hypothesis.** For a prime `p ≥ 5`, deciding whether a map of degree 3 with
+   constant nonzero Jacobian determinant has a zero modulo `p` is NP-complete. So P = NP exactly
+   when that problem is in P. The hard half is `keller_zero_mod_p` in Lean.
+   Over the complex numbers **the zero problem is in NP**, assuming the generalized Riemann
+   hypothesis: a zero modulo a prime lifts to a complex zero by Hensel's lemma. Counting zeros
+   is #P-hard. (These two on paper, from published theorems.)
 3. **Recognising such a map is identity testing**: in coRP, and as hard as testing whether a
    determinant of linear forms is constant, already at degree 2.
 4. **Refuting the map is as hard as refuting the formula**: a Nullstellensatz refutation of one
@@ -67,6 +70,7 @@ CI rebuilds everything on every push.
 | Theorem ([`lean/KellerZero`](lean/KellerZero)) | Says |
 |---|---|
 | `threeSAT_reduces_with_one_checker` | The reduction at degree 3 with `n + 1` gadgets: `10n + ⌈m/2⌉ + 12` variables, constant nonzero Jacobian determinant, a zero exactly when the formula is satisfiable |
+| `keller_zero_mod_p` | Modulo every prime `p ≥ 5` the map has degree 3, a nonzero constant Jacobian determinant, and a zero exactly when the formula is satisfiable |
 | `Seven.threeSAT_reduces_at_degree_seven` | The same at Stambler's degree 7 with his three-variable gadget: `3n + ⌈m/6⌉ + 5` variables against his `3n + 3m` |
 | `det_programMap`, `programMap_eq_zero_iff` | Gadgets, any triangular computation on top of them, and one checking gadget: the determinant and the zeros |
 | `threeSAT_reduces_to_cubic_keller_zero` | Stambler's map lowered to degree 3: `10n + 13m` variables, determinant `(-3456)^(n+m)` |

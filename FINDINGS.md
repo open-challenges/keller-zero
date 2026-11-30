@@ -73,6 +73,7 @@ the reduction at degree 3, or any machine-checked proof of it.
 | Result | Label |
 |---|---|
 | "Does a Keller map have a complex zero?" is in NP, assuming the generalized Riemann hypothesis: a zero modulo a prime that does not divide the Jacobian determinant lifts by Hensel's lemma. With §1 the problem is NP-complete | Paper, from Known results; witnesses checked by `scripts/witness.py` |
+| **The lemma.** For a fixed prime `p ≥ 5`: "does this map of degree 3 with constant nonzero Jacobian determinant have a zero modulo `p`?" is NP-complete, with no hypothesis. So P = NP exactly when that problem is in P (`keller_zero_mod_p`, `AnyField.exists_zero_cubicReduction_iff`) | Lean for NP-hardness; membership in NP is immediate |
 | Counting the zeros is #P-hard | Paper, from Lean facts; Computed on small formulas |
 | Recognising a Keller map is in coRP and is as hard as identity testing for determinants of linear forms, already at degree 2 (`det_jacobian_bilinearMap`) | Lean for the key identity; Paper and Known for the rest |
 | A Nullstellensatz refutation of "the map has no zero" gives one of the formula of no larger degree (`refutation_of_formula`), and conversely with at most twice the degree plus 24 (`Proofs.RefutationOfMap`; 18 on paper). So some maps of degree 3 in `N` variables need certificates of degree `Ω(N)` | Lean, both ways; the lower bounds for formulas are Known |

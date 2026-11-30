@@ -30,7 +30,8 @@ CHECKED = ["det_jacobian", "jacobian_conjecture_fails_dim_three", "fibre_zero", 
            "cubic11Map_not_injective", "threeSAT_reduces_to_cubic_keller_zero",
            "det_jacobian_sum", "det_programMap", "programMap_eq_zero_iff",
            "threeSAT_reduces_with_one_checker", "Seven.det_program7",
-           "Seven.threeSAT_reduces_at_degree_seven",
+           "Seven.threeSAT_reduces_at_degree_seven", "AnyField.exists_zero_cubicReduction_iff",
+           "keller_zero_mod_p",
            "keller_zero_hard_exactly_from_degree_three", "curve_certificate", "not_on_curve",
            "target_certificate", "zeros_of_H", "det_jacobian_bilinearMap", "refutation_of_formula"]
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}

@@ -11,6 +11,7 @@ import KellerZero.CubicReduction
 import KellerZero.Program
 import KellerZero.CompactReduction
 import KellerZero.CompactSeven
+import KellerZero.AnyField
 import KellerZero.Recognition
 import KellerZero.Refutation
 import KellerZero.Open
