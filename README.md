@@ -58,7 +58,8 @@ published by others on 20 July 2026; what is here is its proof in Lean.
 | `quartic-variables`: fewest variables at degree 4 | **7** (baseline 8, published) | [Degree 4 in seven variables](submissions/SecurityQQ/SUBMISSION.md) | 2026-11-27 |
 | `degree-3d`: lowest degree in three variables | 7 (baseline) | [Alpöge's map, as used by Stambler](submissions/alpoge-stambler/SUBMISSION.md) | 2026-11-26 |
 | `variables`: fewest variables | 3 (baseline) | [Alpöge's map, as used by Stambler](submissions/alpoge-stambler/SUBMISSION.md) | 2026-11-26 |
-| `open-statements`: statements proved | 6 of 8 | [O1, O2, O3, O4, O6, O8](submissions/SecurityQQ/SUBMISSION.md) | 2026-11-27 |
+| `open-statements`: statements proved | **8 of 8** | [O5 and O7](submissions/chillout222/SUBMISSION.md), chillout222 | 2026-11-30 |
+| | 6 of 8 | [O1, O2, O3, O4, O6, O8](submissions/SecurityQQ/SUBMISSION.md) | 2026-11-27 |
 
 An entry with 2 variables would settle the plane Jacobian conjecture.
 
@@ -86,8 +87,9 @@ CI rebuilds everything on every push.
 | `mem_fibre_iff_simple_root`, `image_complex`, `image_real`, `Proofs.FibreCount` | The fibres of the gadget are the simple roots of a cubic; it misses one curve and nothing else |
 | `hitsTarget_iff_satisfiable` | One map for all formulas: the formula enters only through the target |
 
-Open in Lean, stated in [`lean/KellerZero/Open.lean`](lean/KellerZero/Open.lean): bijectivity at
-degree two (O5), and that a zero modulo a prime gives a complex zero (O7).
+All eight statements of [`lean/KellerZero/Open.lean`](lean/KellerZero/Open.lean) are proved.
+The last two, bijectivity at degree two (O5, Wang's theorem) and that a zero modulo a prime
+gives a complex zero (O7), were proved by chillout222 on 30 November 2026.
 
 ## Try it
 

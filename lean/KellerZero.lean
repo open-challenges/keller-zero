@@ -21,4 +21,6 @@ import KellerZero.Proofs.QuadraticKellerMapsAreInjective
 import KellerZero.Proofs.FibreCount
 import KellerZero.Proofs.CubicGadgetIsKeller
 import KellerZero.Proofs.RefutationOfMap
+import KellerZero.Proofs.WitnessIsSound
+import KellerZero.Proofs.QuadraticKellerMapsAreBijective
 import KellerZero.Summary
