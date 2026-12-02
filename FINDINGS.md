@@ -49,7 +49,8 @@ exact determinant and zero counts by `scripts/lower_degree.py compact7`). So his
 improved on both counts: fewer variables at his degree, and the least possible degree.
 
 Stambler's map has degree 7. A map of degree 2 with constant nonzero Jacobian determinant is
-injective (Lean) and bijective (Known: Wang, 1980), so 3 is the least degree at which the
+injective and bijective (Lean; the second by chillout222, after Wang, 1980), so 3 is the least
+degree at which the
 question can be hard. `keller_zero_hard_exactly_from_degree_three` states both halves.
 
 | Piece | Label |
@@ -72,7 +73,7 @@ the reduction at degree 3, or any machine-checked proof of it.
 
 | Result | Label |
 |---|---|
-| "Does a Keller map have a complex zero?" is in NP, assuming the generalized Riemann hypothesis: a zero modulo a prime that does not divide the Jacobian determinant lifts by Hensel's lemma. With §1 the problem is NP-complete | Paper, from Known results; witnesses checked by `scripts/witness.py` |
+| "Does a Keller map have a complex zero?" is in NP, assuming the generalized Riemann hypothesis: a zero modulo a prime that does not divide the Jacobian determinant lifts by Hensel's lemma. With §1 the problem is NP-complete | Lean for the lifting (`Proofs.WitnessIsSound`, by chillout222); Paper, from a Known count of primes, for the size of the prime |
 | **The lemma.** For a fixed prime `p ≥ 5`: "does this map of degree 3 with constant nonzero Jacobian determinant have a zero modulo `p`?" is NP-complete, with no hypothesis. So P = NP exactly when that problem is in P (`keller_zero_mod_p`, `AnyField.exists_zero_cubicReduction_iff`) | Lean for NP-hardness; membership in NP is immediate |
 | Counting the zeros is #P-hard | Paper, from Lean facts; Computed on small formulas |
 | Recognising a Keller map is in coRP and is as hard as identity testing for determinants of linear forms, already at degree 2 (`det_jacobian_bilinearMap`) | Lean for the key identity; Paper and Known for the rest |
@@ -135,8 +136,10 @@ list of clauses.
 
 ## What is still open here
 
-- In [`lean/KellerZero/Open.lean`](lean/KellerZero/Open.lean): bijectivity at degree 2 (O5), and
-  that a zero modulo a prime gives a complex zero (O7). The other six statements are proved.
+- Nothing in [`lean/KellerZero/Open.lean`](lean/KellerZero/Open.lean): all eight statements are
+  proved. Bijectivity at degree 2 (O5) and the lifting of a zero modulo a prime to a complex
+  zero (O7) were proved by chillout222 on 30 November 2026
+  ([entry](submissions/chillout222/SUBMISSION.md)).
 - Fewer than 10 variables at degree 3; fewer than 7 at degree 4.
 - The questions at the end of COMPLEXITY.md: the hypothesis in the NP bound, hardness of
   "not injective", the real and rational zero problems.

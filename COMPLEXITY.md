@@ -79,7 +79,8 @@ to degree 3: `10n + 13m` variables, Jacobian determinant `(-3456)^(n+m)`, coeffi
 144 in absolute value and at most 23 terms per coordinate (Computed:
 `scripts/lower_degree.py formula`).
 
-**Degree 2 (Lean: `Proofs.QuadraticKellerMapsAreInjective`; Known: Wang, 1980).** A map of
+**Degree 2 (Lean: `Proofs.QuadraticKellerMapsAreInjective`,
+`Proofs.QuadraticKellerMapsAreBijective`; the theorem is Wang's, 1980).** A map of
 degree at most 2 with constant nonzero Jacobian determinant is injective, and in fact has a
 polynomial inverse. So at degree 2 there is always exactly one zero, and 3 is the least degree
 at which the question can be hard. `keller_zero_hard_exactly_from_degree_three` states the two
@@ -145,7 +146,8 @@ The only zero of the map `(x₁ - 2, x₂ - x₁², …, x_N - x_{N-1}²)`, whic
 Jacobian determinant 1, is `x_k = 2^(2^(k-1))`: its last coordinate has `2^(N-1) + 1` binary
 digits. So a zero cannot be the proof that a zero exists. A zero modulo a prime can.
 
-**Theorem 2 (Paper, from Known results).** Let `F` be a map with integer coefficients whose
+**Theorem 2 (Lean for the direction that needs no hypothesis: `Proofs.WitnessIsSound`; Paper,
+from a Known result, for the other).** Let `F` be a map with integer coefficients whose
 Jacobian determinant is a nonzero constant `c`. Then `F` has a complex zero if and only if
 there are a prime `p` not dividing `c` and a point `a` with coordinates modulo `p` such that
 `F(a) = 0` modulo `p`. Assuming the generalized Riemann hypothesis, `p` can be taken with a
@@ -403,5 +405,6 @@ the formula.
 - The search for earlier statements of Theorems 2, 4 and 5 and Proposition 6 was by keyword on
   arXiv, GitHub, X and the web. They are short enough that some may be folklore.
 - Theorem 2, Theorem 3, Theorem 4 (a), (c), (d), Theorem 5 (c), (d) and Proposition 6 are not
-  formalised. Of Theorem 2, the half that needs no hypothesis is the open statement O7.
+  formalised. Of Theorem 2, the half that needs no hypothesis is in Lean (O7, proved by
+  chillout222); the half that needs the hypothesis is not.
 - Koiran's theorem, Wang's theorem and the lower bounds for formulas are cited, not re-proved.

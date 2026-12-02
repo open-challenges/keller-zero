@@ -20,9 +20,9 @@ Nothing in this file is assumed anywhere: these are definitions of propositions,
 | O2 | `ReductionMapIsKeller` | proved, `Proofs/ReductionMapIsKeller.lean` |
 | O3 | `QuadraticKellerMapsAreInjective` | proved, `Proofs/QuadraticKellerMapsAreInjective.lean` |
 | O4 | `CubicGadgetIsKeller` | proved, `Proofs/CubicGadgetIsKeller.lean` |
-| O5 | `QuadraticKellerMapsAreBijective` | open in Lean (Wang, 1980) |
+| O5 | `QuadraticKellerMapsAreBijective` | proved, `Proofs/QuadraticKellerMapsAreBijective.lean` |
 | O6 | `FibreCount` | proved, `Proofs/FibreCount.lean` |
-| O7 | `WitnessIsSound` | open in Lean (Hensel's lemma and the Nullstellensatz; COMPLEXITY.md, Theorem 2) |
+| O7 | `WitnessIsSound` | proved, `Proofs/WitnessIsSound.lean` |
 | O8 | `RefutationOfMap` | proved, `Proofs/RefutationOfMap.lean` |
 -/
 

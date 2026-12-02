@@ -1,7 +1,7 @@
 ---
 spec: problem.md/v1
 name: Keller Zero
-tagline: 3SAT reduces to finding a zero of a polynomial map of degree 3 with constant Jacobian, checked in Lean. Find smaller gadgets and prove the statements still open.
+tagline: 3SAT reduces to finding a zero of a polynomial map of degree 3 with constant Jacobian, checked in Lean. Find smaller gadgets; all eight posted statements are proved.
 status: active
 domain: formal-methods
 tags: [p-vs-np, complexity-theory, np-hardness, jacobian-conjecture, algebraic-geometry, lean4, mathlib]
@@ -50,7 +50,7 @@ tracks:
     unit: statements
     direction: maximize
     baseline: 0
-    description: How many of the statements in lean/KellerZero/Open.lean have a Lean proof in the repository, exactly as stated, from the three standard axioms. Six of the eight are proved; two are open.
+    description: How many of the statements in lean/KellerZero/Open.lean have a Lean proof in the repository, exactly as stated, from the three standard axioms. All eight are proved.
 
 submit:
   how: pull-request
@@ -67,7 +67,7 @@ quickstart: |
   git clone https://github.com/open-challenges/keller-zero && cd keller-zero
   python3 scripts/check_gadget.py submissions/*/gadget.json    # 10 variables at degree 3, 7 at degree 4, degree 7 in three: the numbers to beat
   cd lean && lake exe cache get && lake build && cd ..         # the checked chain
-  python3 scripts/check_proofs.py                              # statements proved: 6 of 8
+  python3 scripts/check_proofs.py                              # statements proved: 8 of 8
 ---
 
 # Keller Zero
@@ -94,7 +94,8 @@ In [`lean/KellerZero`](lean/KellerZero), on Lean v4.36.0 and Mathlib `fc4f59e5`,
 | `threeSAT_reduces_with_one_checker` | For every 3CNF formula, a map of `10n + ⌈m/2⌉ + 12` integer polynomials of degree at most 3 with constant nonzero Jacobian determinant that has a zero, over any field of characteristic zero, exactly when the formula is satisfiable |
 | `threeSAT_reduces_to_cubic_keller_zero` | The same for Stambler's map lowered to degree 3: `10n + 13m` variables, Jacobian determinant `(-3456)^(n+m)` |
 | `threeSAT_reduces_to_keller_zero` | The same for Stambler's map: degree 7, `3n + 3m` variables |
-| `Proofs.QuadraticKellerMapsAreInjective` | A Keller map of degree at most two is injective, so degree 3 is where hardness starts |
+| `Proofs.QuadraticKellerMapsAreInjective`, `Proofs.QuadraticKellerMapsAreBijective` | A Keller map of degree at most two is injective, and a bijection, so degree 3 is where hardness starts |
+| `Proofs.WitnessIsSound` | A zero modulo a prime at which the Jacobian determinant is not zero gives a complex zero |
 | `det_wireExt`, `aeval_wireExt_eq_zero_iff` | Lowering the degree by adding wires never changes the Jacobian determinant or the zeros |
 | `det_cubic10Map`, `cubic10Map_not_injective` | A map of degree 3 in ten variables is a Keller map and is not injective (and the same for the published eleven-variable one, `Cubic11.lean`) |
 | `refutation_of_formula`, `Proofs.RefutationOfMap` | A Nullstellensatz refutation of "the map has no zero" gives one of the formula of no larger degree, and conversely with at most twice the degree plus 24 |
@@ -137,14 +138,16 @@ The entries of de Bondt are cited from [arXiv:2610.24889](https://arxiv.org/abs/
 are not rebuilt in this repository.
 
 **`open-statements`: prove what is stated.** [`lean/KellerZero/Open.lean`](lean/KellerZero/Open.lean)
-states propositions as definitions, with nothing assumed. Six are proved. Two are open:
+states propositions as definitions, with nothing assumed. All eight are proved. The last two
+came from outside, on 30 November 2026, by chillout222:
 
-| | Statement | On paper |
+| | Statement | Proof |
 |---|---|---|
-| O5 | `QuadraticKellerMapsAreBijective`: a Keller map of degree at most two is a bijection | Wang, 1980 |
-| O7 | `WitnessIsSound`: a zero modulo a prime at which the Jacobian determinant is not zero gives a complex zero | Hensel's lemma and the Nullstellensatz; COMPLEXITY.md, Theorem 2 |
+| O5 | `QuadraticKellerMapsAreBijective`: a Keller map of degree at most two is a bijection (Wang, 1980) | `Proofs/QuadraticKellerMapsAreBijective.lean` |
+| O7 | `WitnessIsSound`: a zero modulo a prime at which the Jacobian determinant is not zero gives a complex zero | `Proofs/WitnessIsSound.lean` |
 
-Your score is the number proved in the repository once your entry is merged.
+The track reopens when a statement is added. Your score is the number proved in the repository
+once your entry is merged.
 
 ## Rules
 

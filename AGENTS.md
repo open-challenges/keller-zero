@@ -30,14 +30,10 @@ cd lean && lake exe cache get && lake build && cd ..    # once; Lean v4.36.0 thr
 python3 scripts/check_proofs.py                         # which statements are proved
 ```
 
-Open: `O5` and `O7` in `lean/KellerZero/Open.lean`. Add `lean/KellerZero/Proofs/<Name>.lean`
-with `theorem KellerZero.Proofs.<Name> : KellerZero.Open.<Name>`. Do not change the statement:
-if it looks false or badly stated, open an issue instead.
-
-- O5 is Wang's theorem. Injectivity is already there
-  (`Proofs/QuadraticKellerMapsAreInjective.lean`); surjectivity is the work.
-- O7 needs Hensel's lemma in several variables over the `p`-adic integers, which Mathlib has
-  only in one variable, and then the Nullstellensatz.
+All eight statements in `lean/KellerZero/Open.lean` are proved; none is open at the moment. When
+one is added: put its proof in `lean/KellerZero/Proofs/<Name>.lean` as
+`theorem KellerZero.Proofs.<Name> : KellerZero.Open.<Name>`. Do not change the statement: if it
+looks false or badly stated, open an issue instead.
 
 ## Entering
 
